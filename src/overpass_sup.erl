@@ -18,6 +18,11 @@ init([]) ->
             type => worker
         },
         #{
+            id => overpass_copernicus_auth,
+            start => {overpass_copernicus_auth, start_link, []},
+            type => worker
+        },
+        #{
             id => job_supervisor,
             start => {job_supervisor, start_link, []},
             type => supervisor

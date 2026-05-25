@@ -6,10 +6,11 @@
         tasking_registry,
         job_supervisor,
         escalation_manager,
-        scheduler
+        scheduler,
+        overpass_copernicus_auth
     ]},
     {mod, {overpass_app, []}},
-    {applications, [kernel, stdlib]},
+    {applications, [kernel, stdlib, crypto, public_key, ssl, inets]},
     {env, []},
     {modules, []},
     {licenses, ["MIT"]},

@@ -32,11 +32,15 @@ all() ->
     ].
 
 init_per_suite(Config) ->
+    application:set_env(overpass, replay_mode, true),
+    application:set_env(overpass, openeo_poll_interval_ms, 50),
     {ok, _} = application:ensure_all_started(overpass),
     Config.
 
 end_per_suite(_Config) ->
     ok = application:stop(overpass),
+    application:unset_env(overpass, replay_mode),
+    application:unset_env(overpass, openeo_poll_interval_ms),
     ok.
 
 init_per_testcase(_TC, Config) ->
