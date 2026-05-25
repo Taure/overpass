@@ -1,0 +1,64 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "S2A_MSIL2A_REPLAY_001",
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "properties": {
+        "datetime": "2024-06-15T10:30:00Z",
+        "eo:cloud_cover": 5.2,
+        "platform": "sentinel-2a",
+        "instruments": ["msi"],
+        "constellation": "sentinel-2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [18.0, 64.0], [19.0, 64.0], [19.0, 65.0], [18.0, 65.0], [18.0, 64.0]
+        ]]
+      },
+      "assets": {
+        "B04": {
+          "href": "https://example.replay/S2A_MSIL2A_REPLAY_001/B04.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized"
+        },
+        "B08": {
+          "href": "https://example.replay/S2A_MSIL2A_REPLAY_001/B08.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized"
+        }
+      },
+      "collection": "SENTINEL-2"
+    },
+    {
+      "id": "S2A_MSIL2A_REPLAY_002",
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "properties": {
+        "datetime": "2024-07-22T10:30:00Z",
+        "eo:cloud_cover": 12.7,
+        "platform": "sentinel-2a",
+        "instruments": ["msi"],
+        "constellation": "sentinel-2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [18.0, 64.0], [19.0, 64.0], [19.0, 65.0], [18.0, 65.0], [18.0, 64.0]
+        ]]
+      },
+      "assets": {
+        "B04": {
+          "href": "https://example.replay/S2A_MSIL2A_REPLAY_002/B04.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized"
+        },
+        "B08": {
+          "href": "https://example.replay/S2A_MSIL2A_REPLAY_002/B08.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized"
+        }
+      },
+      "collection": "SENTINEL-2"
+    }
+  ],
+  "_replay_note": "Hand-crafted fixture for stage insurance. Replace with real captured response from Task #7 live run."
+}
