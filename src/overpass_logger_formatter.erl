@@ -49,9 +49,9 @@ format_value(V) -> io_lib:format("~p", [V]).
 to_iolist(S) when is_binary(S) -> S;
 to_iolist(S) -> S.
 
-level(notice)  -> <<"NOTICE">>;
-level(info)    -> <<"INFO  ">>;
+level(notice) -> <<"NOTICE">>;
+level(info) -> <<"INFO  ">>;
 level(warning) -> <<"WARN  ">>;
-level(error)   -> <<"ERROR ">>;
-level(debug)   -> <<"DEBUG ">>;
-level(L)       -> string:uppercase(atom_to_binary(L)).
+level(error) -> <<"ERROR ">>;
+level(debug) -> <<"DEBUG ">>;
+level(L) -> string:uppercase(atom_to_binary(L)).
