@@ -1,0 +1,17 @@
+{application, overpass, [
+    {description, "Earth-observation tasking pipeline on BEAM"},
+    {vsn, "git"},
+    {registered, [
+        overpass_sup,
+        tasking_registry,
+        job_supervisor,
+        escalation_manager,
+        scheduler
+    ]},
+    {mod, {overpass_app, []}},
+    {applications, [kernel, stdlib]},
+    {env, []},
+    {modules, []},
+    {licenses, ["MIT"]},
+    {links, [{"GitHub", "https://github.com/Taure/overpass"}]}
+]}.
