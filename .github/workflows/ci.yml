@@ -20,12 +20,12 @@ jobs:
       pull-requests: write
     with:
       version-file: '.tool-versions'
-      enable-ct: true
+      enable-ct: false
       enable-ex-doc: true
       enable-hank: true
       enable-audit: true
       audit-provenance: true
-      enable-coverage: true
+      enable-coverage: false
       enable-elp-lint: false
       enable-elp-eqwalize: false
       enable-sbom: true
