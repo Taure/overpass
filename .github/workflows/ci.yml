@@ -26,8 +26,9 @@ jobs:
       enable-audit: true
       audit-provenance: true
       enable-coverage: false
-      enable-elp-lint: false
-      enable-elp-eqwalize: false
+      enable-elp-lint: true
+      enable-elp-eqwalize: true
+      elp-eqwalize-scope: 'all'
       enable-sbom: true
       enable-sbom-scan: true
       enable-dependency-submission: true
